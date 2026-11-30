@@ -23,6 +23,8 @@ class Settings(BaseSettings):
 
     max_agent_steps: int = 5
 
+    memory_history_limit: int = 10
+
     model_config = SettingsConfigDict(
         env_file=".env",
         extra="ignore"

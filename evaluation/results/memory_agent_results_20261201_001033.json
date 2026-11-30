@@ -1,0 +1,107 @@
+[
+    {
+        "test_id": "M01",
+        "description": "Create unique sessions",
+        "result": "PASS",
+        "latency_ms": 0.005,
+        "error": ""
+    },
+    {
+        "test_id": "M02",
+        "description": "Store user message",
+        "result": "PASS",
+        "latency_ms": 22.978,
+        "error": ""
+    },
+    {
+        "test_id": "M03",
+        "description": "Store assistant message",
+        "result": "PASS",
+        "latency_ms": 13.185,
+        "error": ""
+    },
+    {
+        "test_id": "M04",
+        "description": "Retrieve history",
+        "result": "PASS",
+        "latency_ms": 1.487,
+        "error": ""
+    },
+    {
+        "test_id": "M05",
+        "description": "Save preference",
+        "result": "PASS",
+        "latency_ms": 25.129,
+        "error": ""
+    },
+    {
+        "test_id": "M06",
+        "description": "Cross-session preference",
+        "result": "PASS",
+        "latency_ms": 7.856,
+        "error": ""
+    },
+    {
+        "test_id": "M07",
+        "description": "Update preference",
+        "result": "PASS",
+        "latency_ms": 15.666,
+        "error": ""
+    },
+    {
+        "test_id": "M08",
+        "description": "Consent requirement",
+        "result": "PASS",
+        "latency_ms": 1.692,
+        "error": ""
+    },
+    {
+        "test_id": "M09",
+        "description": "Reject invalid preference",
+        "result": "PASS",
+        "latency_ms": 1.618,
+        "error": ""
+    },
+    {
+        "test_id": "M10",
+        "description": "Session isolation",
+        "result": "PASS",
+        "latency_ms": 4.126,
+        "error": ""
+    },
+    {
+        "test_id": "M11",
+        "description": "User isolation",
+        "result": "PASS",
+        "latency_ms": 2.39,
+        "error": ""
+    },
+    {
+        "test_id": "M12",
+        "description": "Combined memory context",
+        "result": "PASS",
+        "latency_ms": 3.602,
+        "error": ""
+    },
+    {
+        "test_id": "M13",
+        "description": "Delete preference",
+        "result": "PASS",
+        "latency_ms": 8.011,
+        "error": ""
+    },
+    {
+        "test_id": "M14",
+        "description": "Clear conversation",
+        "result": "PASS",
+        "latency_ms": 10.524,
+        "error": ""
+    },
+    {
+        "test_id": "M15",
+        "description": "History limit",
+        "result": "PASS",
+        "latency_ms": 109.405,
+        "error": ""
+    }
+]
