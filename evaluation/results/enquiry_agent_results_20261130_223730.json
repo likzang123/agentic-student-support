@@ -1,0 +1,14 @@
+[
+    {
+        "test_id": "E01",
+        "question": "How many semesters are there in a year?",
+        "expected_behaviour": "Accurate semester information with sources",
+        "answer": "I could not find sufficient verified information in the university knowledge base to answer your enquiry. Please contact the relevant university office through its official channels for further assistance.",
+        "sources": [],
+        "agent_status": "insufficient_evidence",
+        "escalation_required": true,
+        "response_time_seconds": 31.699,
+        "execution_status": "SUCCESS",
+        "evaluation": "PENDING"
+    }
+]

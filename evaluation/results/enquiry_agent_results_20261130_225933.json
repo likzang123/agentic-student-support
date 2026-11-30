@@ -1,0 +1,22 @@
+[
+    {
+        "test_id": "E01",
+        "question": " When is the examination period according to the academic calendar?",
+        "expected_behaviour": "Accurate exam information with sources",
+        "answer": "The examination period according to the academic calendar is from 31 March to 4 April 2025 for the February semester, and from 5 January to 16 January 2026 for the September semester.",
+        "sources": [
+            {
+                "source_id": 1,
+                "subject": "administrative",
+                "category": "administrative",
+                "source": "Academic Calendar 2025-Degree (Feb Apr Sep) 02.10.24.pdf",
+                "page": 1
+            }
+        ],
+        "agent_status": "completed",
+        "escalation_required": false,
+        "response_time_seconds": 21.378,
+        "execution_status": "SUCCESS",
+        "evaluation": "PENDING"
+    }
+]

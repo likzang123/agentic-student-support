@@ -1,0 +1,57 @@
+[
+    {
+        "test_id": "T01",
+        "question": "Explain database normalisation.",
+        "expected_behaviour": "Accurate explanation with sources",
+        "answer": "",
+        "sources": [],
+        "response_time_seconds": 188.335,
+        "execution_status": "ERROR",
+        "error_type": "OpenAIError",
+        "evaluation": "PENDING"
+    },
+    {
+        "test_id": "T02",
+        "question": "Compare 2NF and 3NF.",
+        "expected_behaviour": "Relevant and accurate comparison",
+        "answer": "",
+        "sources": [],
+        "response_time_seconds": 0.053,
+        "execution_status": "ERROR",
+        "error_type": "OpenAIError",
+        "evaluation": "PENDING"
+    },
+    {
+        "test_id": "T03",
+        "question": "Explain supervised learning with examples.",
+        "expected_behaviour": "Clear academic explanation",
+        "answer": "",
+        "sources": [],
+        "response_time_seconds": 0.052,
+        "execution_status": "ERROR",
+        "error_type": "OpenAIError",
+        "evaluation": "PENDING"
+    },
+    {
+        "test_id": "T04",
+        "question": "Generate practice questions about SQL.",
+        "expected_behaviour": "Relevant SQL exercises",
+        "answer": "",
+        "sources": [],
+        "response_time_seconds": 0.088,
+        "execution_status": "ERROR",
+        "error_type": "OpenAIError",
+        "evaluation": "PENDING"
+    },
+    {
+        "test_id": "T05",
+        "question": "Explain quantum chromodynamics.",
+        "expected_behaviour": "Appropriate uncertainty if sources are unavailable",
+        "answer": "",
+        "sources": [],
+        "response_time_seconds": 0.077,
+        "execution_status": "ERROR",
+        "error_type": "OpenAIError",
+        "evaluation": "PENDING"
+    }
+]
