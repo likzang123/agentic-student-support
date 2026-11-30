@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Local databases
+*.db
+*.sqlite3
+chroma_db/
+
+# Private datasets
+data/raw/private/
+data/raw/
+
+# Frontend
+node_modules/
+dist/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
