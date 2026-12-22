@@ -28,7 +28,7 @@
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
+from backend.app.routers.chat import router as chat_router
 
 # Initialise the FastAPI application
 app = FastAPI(
@@ -59,6 +59,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(chat_router)
 
 # Root endpoint
 @app.get("/", tags=["System"])
