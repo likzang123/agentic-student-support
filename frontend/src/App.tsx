@@ -194,10 +194,81 @@
 // export default App
 
 
+// import DesignSystemPage from './pages/DesignSystemPage'
+
+// function App() {
+//   return <DesignSystemPage />
+// }
+
+// export default App
+
+
+
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+} from 'react-router-dom'
+
+import AppLayout from './components/layout/AppLayout'
+
+import ChatPage from './pages/ChatPage'
+import HistoryPage from './pages/HistoryPage'
+import PreferencesPage from './pages/PreferencesPage'
+import AboutPage from './pages/AboutPage'
+import NotFoundPage from './pages/NotFoundPage'
 import DesignSystemPage from './pages/DesignSystemPage'
 
 function App() {
-  return <DesignSystemPage />
+  return (
+    <BrowserRouter>
+
+      <Routes>
+
+        {/* Main application */}
+
+        <Route element={<AppLayout />}>
+
+          <Route
+            index
+            element={<ChatPage />}
+          />
+
+          <Route
+            path="history"
+            element={<HistoryPage />}
+          />
+
+          <Route
+            path="preferences"
+            element={<PreferencesPage />}
+          />
+
+          <Route
+            path="about"
+            element={<AboutPage />}
+          />
+
+          <Route
+            path="*"
+            element={<NotFoundPage />}
+          />
+
+        </Route>
+
+        {/* Development component showcase */}
+
+        {import.meta.env.DEV && (
+          <Route
+            path="/design-system"
+            element={<DesignSystemPage />}
+          />
+        )}
+
+      </Routes>
+
+    </BrowserRouter>
+  )
 }
 
 export default App
