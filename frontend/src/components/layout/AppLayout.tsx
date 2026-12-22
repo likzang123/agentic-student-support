@@ -5,8 +5,12 @@ import { Outlet } from 'react-router-dom'
 import Sidebar from './Sidebar'
 import Header from './Header'
 
+import useBackendHealth from '../../hooks/useBackendHealth'
+
 export default function AppLayout() {
   const [sidebarOpen, setSidebarOpen] = useState(false)
+
+  const connectionStatus = useBackendHealth()
 
   const dialogRef = useRef<HTMLDialogElement>(null)
 
@@ -95,6 +99,7 @@ export default function AppLayout() {
 
         <Header
           onMenuClick={() => setSidebarOpen(true)}
+          connectionStatus={connectionStatus}
         />
 
         <main

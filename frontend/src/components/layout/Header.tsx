@@ -4,11 +4,9 @@ import { useLocation } from 'react-router-dom'
 
 import { navigationItems } from '../../constants/navigation'
 
-type ConnectionStatus =
-  | 'connected'
-  | 'disconnected'
-  | 'checking'
-  | 'not-configured'
+import type {
+  ConnectionStatus,
+} from '../../hooks/useBackendHealth'
 
 interface HeaderProps {
   onMenuClick: () => void
@@ -73,6 +71,8 @@ export default function Header({
 
       <div
         role="status"
+        aria-live="polite"
+        aria-atomic="true"
         className="flex shrink-0 items-center gap-2"
       >
         <span
