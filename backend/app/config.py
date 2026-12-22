@@ -25,6 +25,9 @@ class Settings(BaseSettings):
 
     memory_history_limit: int = 10
 
+    orchestrator_max_tasks: int = 3
+    orchestrator_max_input_length: int = 5000
+
     model_config = SettingsConfigDict(
         env_file=".env",
         extra="ignore"
